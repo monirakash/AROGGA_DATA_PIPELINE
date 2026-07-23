@@ -1,0 +1,1458 @@
+category_id,category_name,parent_category_id,level
+1,Baby & Mom Care,,1
+2,Beauty Tools & Device,,1
+3,Elderly Care,,1
+4,First Aid,,1
+5,Food and Nutrition,,1
+6,Fragrance & Perfume,,1
+7,Haircare,,1
+8,Health Hygiene Products,,1
+9,Herbal,,1
+10,Home Care,,1
+11,Medical Devices,,1
+12,Medicine,,1
+13,Men's Grooming,,1
+14,Organic Beauty,,1
+15,Personal Care,,1
+16,Sexual Wellness,,1
+17,Skincare,,1
+18,Sleep Aids & Wellness,,1
+19,Supplement,,1
+20,Surgical & Mobility Aids,,1
+21,Baby Diapers & Clothing,1.0,2
+22,Baby Feeding,1.0,2
+23,Baby Gifts & Toys,1.0,2
+24,Baby Healthcare,1.0,2
+25,Baby Personal Care,1.0,2
+26,Mother Care,1.0,2
+27,Bodycare Tools,2.0,2
+28,Footcare Tools,2.0,2
+29,Grooming Tools,2.0,2
+30,Hair Removal Tools,2.0,2
+31,Nail Care & Art Tools,2.0,2
+32,Skincare Tools,2.0,2
+33,beauty,2.0,2
+34,Adult Diapers & Briefs,3.0,2
+35,Catheters & Accessories,3.0,2
+36,Underpads & Bed Protectors,3.0,2
+37,Antiseptic Cream & Spray,4.0,2
+38,Bandages & Dressings,4.0,2
+39,First Aid Kits,4.0,2
+40,Pain Management,4.0,2
+41,"Breakfast, Diet & Nutrition",5.0,2
+42,Snacks & Beverages,5.0,2
+43,Men's Fragrances,6.0,2
+44,Unisex Fragrances,6.0,2
+45,Women's Fragrances,6.0,2
+46,Hair Masks and Treatments,7.0,2
+47,Shampoos,7.0,2
+48,Face Shields & Goggles,8.0,2
+49,Hand Gloves,8.0,2
+50,Protective Face Masks,8.0,2
+51,Digestive & Vitality Support,9.0,2
+52,Health & Immunity Boosters,9.0,2
+53,Natural Care & Wellness,9.0,2
+54,Electronic Accessories,10.0,2
+55,Household Cleaning & Laundry Essentials,10.0,2
+56,Napkins & Paper Products,10.0,2
+57,Pest Control,10.0,2
+58,Rain Coats & Trenches,10.0,2
+59,Blood Pressure Monitors and Accessories,11.0,2
+60,Glucometers & Diabetic Care,11.0,2
+61,Massage Tools & Equipment,11.0,2
+62,Nebulizing Machine & Masks & Respirators,11.0,2
+63,Other Medical & Diagonostic Tools,11.0,2
+64,Pulse Oximeters,11.0,2
+65,Thermometer,11.0,2
+66,Wearable Health Devices,11.0,2
+67,Weight Managment Products & Scales,11.0,2
+68,Allergy & Immune System,12.0,2
+69,Analgesic & Antipyretic,12.0,2
+70,Anemia & Other Blood Disorders,12.0,2
+71,Anesthetics & Neuromuscular Blocking,12.0,2
+72,Antimicrobial,12.0,2
+73,Bone Formation & Disorders,12.0,2
+74,Cardiovascular System,12.0,2
+75,Central Nervous System,12.0,2
+76,Cerebrovascular System,12.0,2
+77,Chemotherapy & Immunosuppressants,12.0,2
+78,Dermatological Preparations,12.0,2
+79,E.N.T Preparations,12.0,2
+80,Endocrine & Metabolic System,12.0,2
+81,Eye Preparations,12.0,2
+82,Gastrointestinal System,12.0,2
+83,Genitourinary System,12.0,2
+84,Miscellaneous,12.0,2
+85,Musculoskeletal Systems,12.0,2
+86,Respiratory System,12.0,2
+87,"Vitamin, Mineral & Nutritional Deficiency",12.0,2
+88,Beard Care Products,13.0,2
+89,Facial Cleansers for Men,13.0,2
+90,Men's Body Washes & Soaps,13.0,2
+91,Men's Shaving Products,13.0,2
+92,beauty,14.0,2
+93,Bath & Body,15.0,2
+94,Feminine Care,15.0,2
+95,Oral Care,15.0,2
+96,Condoms,16.0,2
+97,Contraceptive & Pregnancy Test Kits,16.0,2
+98,Delay Sprays,16.0,2
+99,Lubricants & Gels,16.0,2
+100,Vitality Boosters,16.0,2
+101,Wellness Supplements,16.0,2
+102,Acne Treatment,17.0,2
+103,Anti-Aging Products,17.0,2
+104,Cleansers,17.0,2
+105,Cream & Moisturizer,17.0,2
+106,Exfoliators,17.0,2
+107,Face Masks,17.0,2
+108,Lip Balm & Petrolium jelly,17.0,2
+109,Serums & Ampoules,17.0,2
+110,Sunscreen & UV Protections,17.0,2
+111,Toner & Mist,17.0,2
+112,Anti Snoring & Noise Solutions,18.0,2
+113,Digestive Probiotic,19.0,2
+114,Fitness Supplements,19.0,2
+115,Multibiotin and Collagen,19.0,2
+116,Personal Wellness,19.0,2
+117,Vitamins and Mineral Supplements,19.0,2
+118,Crutches,20.0,2
+119,Fitness & Gym Equipments,20.0,2
+120,Injury & Orthopedic Supports,20.0,2
+121,Surgical Accessories,20.0,2
+122,Disposable Diapers,21.0,3
+123,Wipes & Holders,21.0,3
+124,Baby & Toddler Foods,22.0,3
+125,Breastfeeding,22.0,3
+126,Milk Formula,22.0,3
+127,Utensils,22.0,3
+128,baby_&_mom_care,23.0,3
+129,Colic & Gas Relief,24.0,3
+130,Nasal Aspirators,24.0,3
+131,Pacifiers & Accessories,24.0,3
+132,Baby Skincare Products,25.0,3
+133,Baby Toothbrushes & Toothpaste,25.0,3
+134,Grooming & Healthcare Kits,25.0,3
+135,Shampoo & Conditioners,25.0,3
+136,"Soaps, Cleansers & Bodywash",25.0,3
+137,Maternity Supplements & Kits,26.0,3
+138,Pregnancy Pillows,26.0,3
+139,Stretch Mark & Moisturizing Care,26.0,3
+140,baby_&_mom_care,26.0,3
+141,beauty,27.0,3
+142,beauty,28.0,3
+143,Razors & Shavers,29.0,3
+144,Waxing Kits,30.0,3
+145,Pedicure & Manicure Products,31.0,3
+146,Blackhead Extractors,32.0,3
+147,Facial Rollers,32.0,3
+148,beauty,32.0,3
+149,healthcare,34.0,3
+150,healthcare,35.0,3
+151,healthcare,36.0,3
+152,healthcare,37.0,3
+153,healthcare,38.0,3
+154,healthcare,39.0,3
+155,healthcare,40.0,3
+156,medicine,40.0,3
+157,Tea & Coffee,41.0,3
+158,Beverages,42.0,3
+159,Snacks,42.0,3
+160,Men's Body Spray,43.0,3
+161,Men's Eau de Parfum (EDP),43.0,3
+162,Men's Eau de Toilette (EDT),43.0,3
+163,beauty,44.0,3
+164,Women's Deodorant & Roll On,45.0,3
+165,Hair Oil & Tonics,46.0,3
+166,Hair Serum,46.0,3
+167,Anti Dandruff Shampoos,47.0,3
+168,Anti Hairfall Shampoos,47.0,3
+169,Daily Shampoos,47.0,3
+170,Hair Growth Shampoo,47.0,3
+171,Moisturizing Shampoos,47.0,3
+172,Strengthening Shampoos,47.0,3
+173,healthcare,48.0,3
+174,healthcare,49.0,3
+175,healthcare,50.0,3
+176,Herbs for Digestive Care,51.0,3
+177,Herbs for Immunity,52.0,3
+178,Honey & Seeds,52.0,3
+179,herbal,52.0,3
+180,Herbs for Personal Care,53.0,3
+181,Herbs for Skin Care,53.0,3
+182,Gadgets & Accessories,54.0,3
+183,Air Fresheners,55.0,3
+184,Hand Washes & Sanitizers,55.0,3
+185,Tissues & Napkins,56.0,3
+186,Toilet Paper,56.0,3
+187,Insect Baits,57.0,3
+188,Insecticide Sprays,57.0,3
+189,Mosquito Repellent & Coils,57.0,3
+190,Umbrellas,58.0,3
+191,healthcare,59.0,3
+192,healthcare,60.0,3
+193,healthcare,61.0,3
+194,healthcare,62.0,3
+195,healthcare,63.0,3
+196,healthcare,64.0,3
+197,healthcare,65.0,3
+198,healthcare,66.0,3
+199,healthcare,67.0,3
+200,Allergic Disorders,68.0,3
+201,"Vaccines, Anti-Sera & Immunological Drug",68.0,3
+202,NSAIDs,69.0,3
+203,Non-Opioid Analgesics,69.0,3
+204,Iron Deficiency Anemia,70.0,3
+205,Macrocytic Anemia,70.0,3
+206,Other Anemia,70.0,3
+207,Anesthesia Recovery,71.0,3
+208,General Anesthesia,71.0,3
+209,Local & Regional Anesthetics,71.0,3
+210,Muscle Relaxants,71.0,3
+211,Post-Operative Pain,71.0,3
+212,Anti-Bacterial,72.0,3
+213,Anti-Fungal,72.0,3
+214,Anti-Helminthic,72.0,3
+215,Anti-Protozoal,72.0,3
+216,Anti-Viral,72.0,3
+217,Bone Formation,73.0,3
+218,Cartilage Formation,73.0,3
+219,Inflammations Of Bones & Joints,73.0,3
+220,Anti-Arrhythmic,74.0,3
+221,Anti-Coagulants,74.0,3
+222,Anti-Hypertensive,74.0,3
+223,Anti-Ischaemic,74.0,3
+224,Antiplatelet & Anti-Fibrinolytic,74.0,3
+225,Congestive Heart Failure,74.0,3
+226,Lipid Regulation,74.0,3
+227,Peripheral & Cerebral Vasodilatation & Neurosensory Oxygenator,74.0,3
+228,Acute Migraine,75.0,3
+229,Anti-Psychotic,75.0,3
+230,Depression & Anxiety,75.0,3
+231,Epilepsy/Convulsion,75.0,3
+232,Nausea Vomiting & Vertigo,75.0,3
+233,Neurodegenerative Diseases,75.0,3
+234,Other Cns Diseases,75.0,3
+235,Prophylactics Of Migraine,75.0,3
+236,Sedation & Hypnosis,75.0,3
+237,Ischemic Stroke,76.0,3
+238,Cytotoxic Chemotherapy,77.0,3
+239,Cytotoxic Immunosuppressants,77.0,3
+240,Hormonal Chemotherapy,77.0,3
+241,Mineralocorticoid Receptor Antagonists,77.0,3
+242,Protein Kinase Inhibitor,77.0,3
+243,Targeted Cancer Therapy,77.0,3
+244,Acne & Rosacea,78.0,3
+245,Anti-Eczema & Anti-Psoriasis,78.0,3
+246,Anti-Septics & Skin Disinfectants,78.0,3
+247,Combined Topical Corticosteroids,78.0,3
+248,Dressing Products,78.0,3
+249,Hair Growth Inhibitor,78.0,3
+250,Hyperpigmentation,78.0,3
+251,Ichthyosis & Scaly Skin,78.0,3
+252,Medicated Shampoo,78.0,3
+253,Medicated Soap,78.0,3
+254,Miscellaneous Topical Agents,78.0,3
+255,Other Scalp Preparations,78.0,3
+256,Preparations For Warts & Calluses,78.0,3
+257,Prescription Medication,78.0,3
+258,Protection Of Skin From Solar Radiation,78.0,3
+259,Topical Analgesics,78.0,3
+260,Topical Anti-Infectives,78.0,3
+261,"Topical Antihistamines, Antipruritic & Local Anesthetics",78.0,3
+262,Aural Preparations,79.0,3
+263,Mouth & Throat Preparations,79.0,3
+264,Nasal Preparations,79.0,3
+265,Anti-Diabetic (Oral Hypoglycemic Drugs),80.0,3
+266,Anti-Diabetic (Parenteral Hypoglycemic Drugs),80.0,3
+267,Corticosteroid,80.0,3
+268,Diabetic Peripheral Neuropathy,80.0,3
+269,"Hypothalamic, Pituitary Hormones & Anti-Oestrogens",80.0,3
+270,Other Hormonal,80.0,3
+271,Sex Hormones,80.0,3
+272,Thyroid Hormones & Anti Thyroid,80.0,3
+273,Combined Ophthalmic Non-Steroid,81.0,3
+274,Combined Ophthalmic Steroid & Anti-Biotic,81.0,3
+275,Dry Eyes,81.0,3
+276,Exocrine Secretions,81.0,3
+277,Miotics And Glaucoma,81.0,3
+278,Mydriatic And Cycloplegic Agents,81.0,3
+279,Ocular Perioperatives,81.0,3
+280,Ophthalmic & Topical Antibacterial,81.0,3
+281,Ophthalmic Anti-Allergic,81.0,3
+282,Ophthalmic Anti-Bacterial,81.0,3
+283,Ophthalmic Anti-Fungal,81.0,3
+284,Ophthalmic Anti-Viral,81.0,3
+285,Ophthalmic Non-Steroid,81.0,3
+286,Ophthalmic Steroid,81.0,3
+287,Ophthalmic Steroid & Antibiotic Combined Preparations,81.0,3
+288,Other Ophthalmic,81.0,3
+289,Preparations For Ophthalmic Diagnosis,81.0,3
+290,Chronic Inflammatory Disease,82.0,3
+291,Constipation,82.0,3
+292,Diarrhea,82.0,3
+293,Dyspepsia,82.0,3
+294,Emetics,82.0,3
+295,Esophagitis,82.0,3
+296,GERD,82.0,3
+297,Intestinal Secretions,82.0,3
+298,Local Preparation For Anal & Rectal Disorder,82.0,3
+299,Peptic Ulcer,82.0,3
+300,Zollinger-Ellison Syndrome,82.0,3
+301,Anti-Kidney Stone,83.0,3
+302,Genital Problems,83.0,3
+303,Other Genito-Urinary,83.0,3
+304,Prostate Enlargement,83.0,3
+305,Urinary Anti-Infective,83.0,3
+306,Age-Related Macular Degeneration,84.0,3
+307,Contrast Medium,84.0,3
+308,Herbal And Nutraceuticals,84.0,3
+309,Other Preparations,84.0,3
+310,Tyrosine Kinase Inhibitor,84.0,3
+311,Vaso Protective,84.0,3
+312,Anti- Inflammatory & Anti-Rheumatic,85.0,3
+313,Neuromuscular Disorders,85.0,3
+314,Soft- Tissue Inflammation,85.0,3
+315,Asthma & Prophylaxis,86.0,3
+316,Cough & Cold,86.0,3
+317,Respiratory Stimulants & Pulmonary Surfactant,86.0,3
+318,Combined Multi-Vitamin & Multi-Mineral,87.0,3
+319,Combined Vitamin Preparations,87.0,3
+320,Mineral Preparations,87.0,3
+321,Nutritional & Energy Supplements,87.0,3
+322,Oral Nutritional Preparations,87.0,3
+323,Specific Vitamins,87.0,3
+324,Water & Electrolytes Replacement & Plasma Substitute,87.0,3
+325,beauty,88.0,3
+326,beauty,89.0,3
+327,beauty,90.0,3
+328,beauty,91.0,3
+329,Bar Soap,93.0,3
+330,Body Lotion & Cream,93.0,3
+331,Body Oils & Creams,93.0,3
+332,Body Powders,93.0,3
+333,Body Scrubs & Exfoliators,93.0,3
+334,Body Wash & Shower Gel,93.0,3
+335,Foot Cream & Lotion,93.0,3
+336,Massage Oils & Creams,93.0,3
+337,Nail Cream,93.0,3
+338,Feminine Creams,94.0,3
+339,Feminine Wipes and Cleansers,94.0,3
+340,Menstrual Cups,94.0,3
+341,Sanitary Pads & Tampons,94.0,3
+342,Dental Floss,95.0,3
+343,Mouthwash,95.0,3
+344,Toothbrushes & Toothpaste,95.0,3
+345,beauty,95.0,3
+346,sexual_wellness,96.0,3
+347,medicine,97.0,3
+348,sexual_wellness,97.0,3
+349,sexual_wellness,98.0,3
+350,medicine,99.0,3
+351,sexual_wellness,99.0,3
+352,sexual_wellness,100.0,3
+353,medicine,101.0,3
+354,sexual_wellness,101.0,3
+355,supplement,101.0,3
+356,Acne Products,102.0,3
+357,Spot Treatment,102.0,3
+358,Anti-Wrinkle Creams & Serums,103.0,3
+359,Eye Creams,103.0,3
+360,Retinol Products,103.0,3
+361,beauty,103.0,3
+362,Cleansing Oil & Gel,104.0,3
+363,Face Wash,104.0,3
+364,Micellar Water,104.0,3
+365,Day Creams,105.0,3
+366,Dry Cream,105.0,3
+367,Face Oils,105.0,3
+368,Hydrating Moisturizer,105.0,3
+369,Mattifying Moisturizers,105.0,3
+370,Night Creams,105.0,3
+371,Rich Creams,105.0,3
+372,Sensitive Skin Moisturizers,105.0,3
+373,Whitening & Brightening Cream,105.0,3
+374,beauty,105.0,3
+375,"Chemical Exfoliators (AHA, BHA, Enzyme)",106.0,3
+376,Clay Masks,107.0,3
+377,Face Packs,107.0,3
+378,Sleeping Masks,107.0,3
+379,beauty,108.0,3
+380,Brightening Serum,109.0,3
+381,Multi Functional Serum,109.0,3
+382,Soothing and Calming Serum,109.0,3
+383,Vitamin Infused Serum,109.0,3
+384,beauty,110.0,3
+385,Hydrating Toners,111.0,3
+386,healthcare,112.0,3
+387,Detox,113.0,3
+388,Fish Oil,113.0,3
+389,Fat Loss,114.0,3
+390,Glucosamine,114.0,3
+391,Immunity Supplements,114.0,3
+392,Men's Fertility Support,114.0,3
+393,Other Supplements,114.0,3
+394,Biotin,115.0,3
+395,Collagen,115.0,3
+396,Men's Multivitamins,115.0,3
+397,Other Multivitamin,115.0,3
+398,Relaxation,115.0,3
+399,Women's Multivitamins,115.0,3
+400,supplement,116.0,3
+401,Mineral,117.0,3
+402,Vitamin,117.0,3
+403,healthcare,118.0,3
+404,healthcare,119.0,3
+405,healthcare,120.0,3
+406,healthcare,121.0,3
+407,baby_&_mom_care,122.0,4
+408,Wipes & Refills,123.0,4
+409,baby_&_mom_care,123.0,4
+410,Baby & Mom Beverages,124.0,4
+411,baby_&_mom_care,124.0,4
+412,baby_&_mom_care,125.0,4
+413,Infant & Follow On (0 - 12 Months),126.0,4
+414,Toddler Milk (1 - 3 years),126.0,4
+415,baby_&_mom_care,126.0,4
+416,baby_&_mom_care,127.0,4
+417,baby healthcare products,129.0,4
+418,baby_&_mom_care,130.0,4
+419,Baby Safety,131.0,4
+420,Baby Lotion,132.0,4
+421,Baby Oil,132.0,4
+422,Baby Powder,132.0,4
+423,baby_&_mom_care,133.0,4
+424,baby_&_mom_care,134.0,4
+425,baby_&_mom_care,135.0,4
+426,Baby & Mom Body Wash & Shower Gel,136.0,4
+427,Maternity Kits & Accessories,137.0,4
+428,Pregnancy & Fertility,137.0,4
+429,baby_&_mom_care,138.0,4
+430,baby_&_mom_care,139.0,4
+431,beauty,143.0,4
+432,beauty,144.0,4
+433,beauty,145.0,4
+434,beauty,146.0,4
+435,beauty,147.0,4
+436,food,157.0,4
+437,Digestive Powder Mix,158.0,4
+438,Syrups & Powder Drinks,158.0,4
+439,Cookies,159.0,4
+440,"Gums, Mints & Mouth Fresheners",159.0,4
+441,beauty,160.0,4
+442,beauty,161.0,4
+443,beauty,162.0,4
+444,beauty,164.0,4
+445,beauty,165.0,4
+446,beauty,166.0,4
+447,beauty,167.0,4
+448,Conditioner,168.0,4
+449,beauty,168.0,4
+450,beauty,169.0,4
+451,beauty,170.0,4
+452,beauty,171.0,4
+453,beauty,172.0,4
+454,herbal,176.0,4
+455,herbal,177.0,4
+456,herbal,178.0,4
+457,herbal,180.0,4
+458,herbal,181.0,4
+459,Batteries,182.0,4
+460,home_care,183.0,4
+461,home_care,184.0,4
+462,home_care,185.0,4
+463,home_care,186.0,4
+464,home_care,187.0,4
+465,home_care,188.0,4
+466,home_care,189.0,4
+467,home_care,190.0,4
+468,"Anaphylaxis, Mydriatic & Cycloplegic Agents, Adrenoceptor Stimulants, Analeptics",200.0,4
+469,"Anti-Emetic Drugs, Miscellaneous Sedatives & Hypnotics, Sedating Anti-Histamine",200.0,4
+470,Anti-Histamine & Decongestant,200.0,4
+471,Corticosteroid,200.0,4
+472,"Corticosteroid, Glucocorticoids, Nasal Steroid",200.0,4
+473,"Corticosteroid, Glucocorticoids, Triamcinolone & Combined Preparations",200.0,4
+474,"Corticosteroid, Other Topical Corticosteroids",200.0,4
+475,"Corticosteroid, Respiratory Corticosteroids",200.0,4
+476,Non-Sedating Antihistamines,200.0,4
+477,Sedating Anti-Histamine,200.0,4
+478,"Anti-Leprotic, Immunosuppressant",201.0,4
+479,"Antidote, Immunosuppressant",201.0,4
+480,"Cerebral Palsy, Vaccines, Anti-Sera & Immunoglobulin",201.0,4
+481,"Disease-Modifying Antirheumatic Drugs, Immunosuppressant",201.0,4
+482,Immunosuppressant,201.0,4
+483,"Immunosuppressant, Miscellaneous Topical Agents",201.0,4
+484,"Immunosuppressant, Vaccines, Anti-Sera & Immunoglobulin",201.0,4
+485,"Vaccines, Anti-Sera & Immunoglobulin",201.0,4
+486,medicine,202.0,4
+487,medicine,203.0,4
+488,Combined Iron & Vitamin,204.0,4
+489,"Combined Iron, Vitamin & Mineral",204.0,4
+490,Combined Multi-Vitamin & Multi-Mineral,204.0,4
+491,Oral Iron Preparations,204.0,4
+492,Parenteral Iron Preparations,204.0,4
+493,Megaloblastic Anemia,205.0,4
+494,"Megaloblastic Anemia, Vitamin-B",205.0,4
+495,Haemolytic Hypoplastic & Renal Anemia,206.0,4
+496,"Anticholinesterases, Myasthenia Gravis",207.0,4
+497,Benzodiazepine Antagonist,207.0,4
+498,"Benzodiazepine Antagonist, Benzodiazepine Hypnotics, Benzodiazepine Sedatives",207.0,4
+499,General (Inhalation) Anesthetics,208.0,4
+500,General Anesthetics,208.0,4
+501,Local & Surface Anesthesia,209.0,4
+502,"Local & Surface Anesthesia, Topical Local Anesthetics",209.0,4
+503,Regional Anesthesia,209.0,4
+504,Depolarizing Muscle Relaxants,210.0,4
+505,Non Depolarizing Muscle Relaxants,210.0,4
+506,Non Opioid Analgesics,211.0,4
+507,Opioid Analgesics,211.0,4
+508,1St Gen Cephalosporins,212.0,4
+509,2Nd Gen Cephalosporins,212.0,4
+510,3Rd Gen Cephalosporins,212.0,4
+511,4-Quinolone,212.0,4
+512,"4-Quinolone, Aural Anti-Bacterial",212.0,4
+513,"4-Quinolone, Ophthalmic Antibacterial",212.0,4
+514,"4-Quinolone, Phlebotonic & Vascular Protecting",212.0,4
+515,4Th Gen Cephalosporins,212.0,4
+516,Aminoglycosides,212.0,4
+517,"Aminoglycosides, Anti-Tubercular Antibiotics",212.0,4
+518,Anti-Tubercular Antibiotics,212.0,4
+519,Anti-Tubercular Chemotherapeutics,212.0,4
+520,"Antimicrobial, Sulphonamides & Trimethoprim",212.0,4
+521,Benzylpenicillin & Phenoxymethyl Penicillin,212.0,4
+522,Beta-Lactam Antibiotics,212.0,4
+523,Broad Spectrum Penicillins,212.0,4
+524,"Broad Spectrum Penicillins, Other Beta-Lactam Antibiotics",212.0,4
+525,Combined Anti- Tubercular,212.0,4
+526,"Ear Anti-Infectives & Antiseptics, Eye Anti-Infectives & Antiseptics, Macrolides",212.0,4
+527,"Eye Anti-Infectives & Antiseptics, Tetracycline, Topical Antibiotics For Acne",212.0,4
+528,Glycopeptide,212.0,4
+529,Intracellular Antibiotic,212.0,4
+530,Long Acting Penicillin,212.0,4
+531,Macrolides,212.0,4
+532,Mecillinams,212.0,4
+533,Other Antibacterial,212.0,4
+534,Other Antibiotic,212.0,4
+535,Penicillinase-Resistant Penicillins,212.0,4
+536,Tetracycline,212.0,4
+537,medicine,212.0,4
+538,"Candida Infections, Echinocandins",213.0,4
+539,Subcutaneous And Mycoses,213.0,4
+540,"Subcutaneous And Mycoses, Topical Antifungal",213.0,4
+541,"Subcutaneous And Mycoses, Vaginal And Vulval Condition",213.0,4
+542,"Vaginal And Vulval Condition, Imidazole Antifungal Agent",213.0,4
+543,Anthelmintic,214.0,4
+544,Amoebicides,215.0,4
+545,Anti-Malarial,215.0,4
+546,"Anti-Malarial , Disease-Modifying Antirheumatic Drugs ,  Rheumatoid Arthritis",215.0,4
+547,"Antimicrobial Drugs, Systemic Urinary Anti- Infective",215.0,4
+548,Other Anti-Protozoals,215.0,4
+549,Anti-Retroviral,216.0,4
+550,"Anti-Retroviral Drugs, Hepatitis B",216.0,4
+551,Hepatitis B,216.0,4
+552,"Hepatitis B, Hepatitis C",216.0,4
+553,Hepatitis C,216.0,4
+554,Herpes Simplex & Varicella-Zoster,216.0,4
+555,Respiratory Viral Infections,216.0,4
+556,medicine,216.0,4
+557,"Androgens, Hormone In Bone Formation",217.0,4
+558,Bisphosphonate,217.0,4
+559,Combined Preparations: Inhibiting Bone Resorption,217.0,4
+560,Hormone In Bone Formation,217.0,4
+561,Inhibiting Bone Resorption,217.0,4
+562,Minerals In Bone Formation,217.0,4
+563,"Vitamin In Bone Formation, Vitamin-D Preparations",217.0,4
+564,Stimulation Of Cartilage Formation,218.0,4
+565,Osteoarthritis,219.0,4
+566,Osteoarthritis & Rheumatoid Arthritis,219.0,4
+567,"Osteoarthritis, Rheumatoid Arthritis, Gout, NSAIDs",219.0,4
+568,Beta Blockers,220.0,4
+569,Beta-Blockers,220.0,4
+570,Calcium-Channel Blockers,220.0,4
+571,Paroxysmal Supraventricular Tachycardia,220.0,4
+572,Potassium Channel Blockers,220.0,4
+573,Sodium Channel Blockers,220.0,4
+574,"Anti-Coagulants, Anti-Platelet, Thrombolytics",221.0,4
+575,"Anti-Coagulants, Anti-Platelet, Thrombolytics, Oral Anti-Coagulants",221.0,4
+576,"Anti-Platelet, Thrombolytics",221.0,4
+577,Hematopoietic,221.0,4
+578,Oral Anti-Coagulants,221.0,4
+579,Parenteral Anti-Coagulants,221.0,4
+580,Thrombolytics,221.0,4
+581,medicine,221.0,4
+582,Alpha Adrenoceptor Blocker,222.0,4
+583,"Alpha Adrenoceptor Blocker, Beta-Adrenoceptor Blocker",222.0,4
+584,"Alpha Adrenoceptor Blocker, Beta-Blockers",222.0,4
+585,"Alpha Adrenoceptor Blocker, Bph/ Urinary Retention/ Urinary Incontinence",222.0,4
+586,Alpha And Beta-Adrenergic Agonist,222.0,4
+587,"Anti-Hypertensive, Endothelin Receptor Antagonist",222.0,4
+588,Carbonic Anhydrase Inhibitor,222.0,4
+589,Central Sympatholytic,222.0,4
+590,Combined Anti-Hypertensive,222.0,4
+591,Direct Renin Inhibitors,222.0,4
+592,Osmotic Diuretics,222.0,4
+593,medicine,222.0,4
+594,Anti-Anginal & Anti-Ischaemic,223.0,4
+595,Anti-Anginal & Lipid Lowering Drugs,223.0,4
+596,"Anti-Hypertensive, Other Anti-Anginal & Anti-Ischaemic",223.0,4
+597,Calcium-Channel Blockers,223.0,4
+598,Nitrates: Coronary Vasodilators,223.0,4
+599,Potassium-Channel Activator,223.0,4
+600,Anti-Fibrinolytic,224.0,4
+601,"Anti-Fibrinolytic, Haemostatic",224.0,4
+602,Haemostatic,224.0,4
+603,Angiotensin-Converting Enzyme Inhibitors,225.0,4
+604,"Angiotensin-Converting Enzyme Inhibitors, Direct Renin Inhibitors",225.0,4
+605,Diuretics & Aldosterone Antagonists,225.0,4
+606,Inotropic-Sympathomimetics,225.0,4
+607,Loop Diuretics,225.0,4
+608,"Other Adrenoceptor Stimulants, Vasoconstrictor/Venotonic",225.0,4
+609,Positive Inotropic,225.0,4
+610,Thiazide Diuretics,225.0,4
+611,Vasoconstrictor/Venotonic,225.0,4
+612,Ezetimibe,226.0,4
+613,Fibrates,226.0,4
+614,"Other Anti-Anginal & Anti-Ischaemic , Statins",226.0,4
+615,Other Lipid Regulator,226.0,4
+616,Cerebral Vasodilator & Neurosensory Oxygenator,227.0,4
+617,Muscular Energy Metabolism,227.0,4
+618,Peripheral Vasodilators,227.0,4
+619,5-Ht Agonists,228.0,4
+620,"Anti-Histamine, Migraine",228.0,4
+621,Ergot Alkaloids,228.0,4
+622,"Rheumatoid Arthritis, NSAIDs, Migraine",228.0,4
+623,Anti-Manic,229.0,4
+624,"Anticholinergics/Anti-Spasmodics, Phenothiazine",229.0,4
+625,Atypical Neuroleptic,229.0,4
+626,Phenothiazine,229.0,4
+627,Atypical Anti-Depressant,230.0,4
+628,Combined Anxiolytics & Anti-Depressant,230.0,4
+629,Serotonin-Norepinephrine Reuptake Inhibitor,230.0,4
+630,Ssris & Related Anti-Depressant,230.0,4
+631,Tricyclic & Related Anti-Depressants,230.0,4
+632,Tricyclic Anti-Depressant,230.0,4
+633,Adjunct Anti-Epileptic,231.0,4
+634,"Adjunct Anti-Epileptic Drugs, Barbiturates",231.0,4
+635,"Adjunct Anti-Epileptic, Tremor, Tics & Related Disorder",231.0,4
+636,Primary Anti-Epileptic,231.0,4
+637,"Sedatives, Centrally Acting Skeletal Muscle Relaxants, Primary Anti-Epileptic",231.0,4
+638,Anti Vertigo,232.0,4
+639,"Anti Vertigo, Anti-Emetic",232.0,4
+640,Anti-Emetic,232.0,4
+641,"Anti-Emetic, Phenothiazine",232.0,4
+642,"Anti-Emetic, Prokinetic",232.0,4
+643,"Anti-Emetic, Supportive Care Therapy",232.0,4
+644,Meniere'S Diseases,232.0,4
+645,Phenothiazine,232.0,4
+646,Anti-Alzheimer,233.0,4
+647,Antiparkinson,233.0,4
+648,"Antiparkinson, Motility Stimulants/Dopamine Antagonist",233.0,4
+649,"Butyrophenone, Tremor, Tics & Related Disorder",233.0,4
+650,Dementia,233.0,4
+651,Anti-Obesity Drugs,234.0,4
+652,Antidote,234.0,4
+653,"Antidote, Cough Expectorants & Mucolytics",234.0,4
+654,Cns Stimulants,234.0,4
+655,Neurodegenerative Disease/Neuromuscular Disorder,234.0,4
+656,Substance Dependence,234.0,4
+657,Anti-Histamine,235.0,4
+658,Beta-Blockers,235.0,4
+659,Miscellaneous Prophylactic Migraine,235.0,4
+660,Tricyclic Anti-Depressant,235.0,4
+661,"Adjunct Anti-Epileptic, Benzodiazepine Hypnotics",236.0,4
+662,Benzodiazepine Hypnotics,236.0,4
+663,"Benzodiazepine Hypnotics, Benzodiazepine Sedatives",236.0,4
+664,Benzodiazepine Sedatives,236.0,4
+665,Miscellaneous Sedatives & Hypnotics,236.0,4
+666,Angiotensin-Ll Receptor Blocker,237.0,4
+667,Anti-Platelet,237.0,4
+668,medicine,238.0,4
+669,medicine,239.0,4
+670,Cytotoxic Chemotherapy,240.0,4
+671,Immunological Chemotherapy,240.0,4
+672,medicine,240.0,4
+673,medicine,241.0,4
+674,medicine,242.0,4
+675,medicine,243.0,4
+676,Acne Treatment,244.0,4
+677,"Benzoyl Peroxide, Azelaic Acid",244.0,4
+678,"Oral Contraceptive, Oral Hormonal Preparations For Acne",244.0,4
+679,Oral Retinoids For Acne,244.0,4
+680,Topical Antibiotic & Retinoid,244.0,4
+681,Topical Antibiotics For Acne,244.0,4
+682,Coal-Tar Preparations,245.0,4
+683,"Coal-Tar Preparations, Combined Emollients",245.0,4
+684,Combined Dithranol,245.0,4
+685,Combined Emollients,245.0,4
+686,Drugs Affecting The Immune Response,245.0,4
+687,Oral Retinoid,245.0,4
+688,Topical Retinoid,245.0,4
+689,Topical Vitamin D,245.0,4
+690,Anti-Septic Preparations,246.0,4
+691,Bleaching And Disinfectants,246.0,4
+692,Chlorhexidine & Chloroxylenol,246.0,4
+693,Clobetasol/Clobetasone & Combined Preparations,247.0,4
+694,Combined Betamethasone,247.0,4
+695,Combined Fluocinolone,247.0,4
+696,"Combined Fluocinolone, Nasal Steroid",247.0,4
+697,"Combined Fluocinolone, Respiratory Corticosteroids",247.0,4
+698,Combined Hydrocortisone,247.0,4
+699,Combined Topical Fluticasone,247.0,4
+700,Other Topical Corticosteroids,247.0,4
+701,Triamcinolone & Combined Preparations,247.0,4
+702,medicine,248.0,4
+703,medicine,249.0,4
+704,Hydroquinone,250.0,4
+705,Topical Urea,251.0,4
+706,medicine,252.0,4
+707,medicine,253.0,4
+708,medicine,254.0,4
+709,medicine,255.0,4
+710,Anti Neoplastic,256.0,4
+711,Combined Preparations,256.0,4
+712,Topical Salicylics,256.0,4
+713,medicine,257.0,4
+714,Sunblock Preparation,258.0,4
+715,"Local Antipruritic, Topical Analgesics, Topical Anti-Inflammatory",259.0,4
+716,"Topical Analgesics, Topical Anti-Inflammatory",259.0,4
+717,medicine,259.0,4
+718,Combined Anti-Infective & Anesthetic,260.0,4
+719,"Combined Fluocinolone, Topical Antifungal",260.0,4
+720,Diaper Rash,260.0,4
+721,"Local Antipruritic, Parasiticidal",260.0,4
+722,Other Antifungal,260.0,4
+723,"Other Antifungal, Topical Antifungal",260.0,4
+724,Parasiticidal,260.0,4
+725,"Parasiticidal, Topical Antifungal",260.0,4
+726,Topical Antibiotic,260.0,4
+727,Topical Antifungal,260.0,4
+728,Topical Antiviral,260.0,4
+729,"Vaginal And Vulval Condition, Topical Antifungal",260.0,4
+730,"Combined Hydrocortisone , Local Antipruritic",261.0,4
+731,Local Antipruritic,261.0,4
+732,"Local Antipruritic, Topical Antihistamines",261.0,4
+733,Topical Local Anesthetics,261.0,4
+734,Anti-Fungal Or Anti-Bacterial Ear Drops,262.0,4
+735,Aural Anti-Bacterial,262.0,4
+736,"Aural Anti-Bacterial, Ophthalmic Antibacterial",262.0,4
+737,Aural Anti-Fungal,262.0,4
+738,Cerumenolytic,262.0,4
+739,Combined Aural Steroid & Antibiotic,262.0,4
+740,"Combined Aural Steroid & Antibiotic, Combined Ophthalmic Steroid - Antibiotic",262.0,4
+741,Irrigation In Surgery,263.0,4
+742,Oral Preparations,263.0,4
+743,Mast Cell Stabiliser,264.0,4
+744,"Mast Cell Stabiliser, Ophthalmic Non-Steroid",264.0,4
+745,Nasal Anti-Histamine,264.0,4
+746,Nasal Decongestants,264.0,4
+747,Nasal Decongestants & Other Nasal Preparations,264.0,4
+748,"Nasal Decongestants & Other Nasal Preparations, Respiratory Corticosteroids",264.0,4
+749,Nasal Steroids,264.0,4
+750,Alpha-Glucosidase Inhibitor,265.0,4
+751,Biguanides,265.0,4
+752,Combined Oral Hypoglycemic,265.0,4
+753,Dipeptidyl Peptidase-4 (Dpp-4) Inhibitor,265.0,4
+754,Meglitinide Analogues,265.0,4
+755,SGLT2 Inhibitors,265.0,4
+756,Sulfonylureas,265.0,4
+757,Thiazolidinedione,265.0,4
+758,Combination Insulin,266.0,4
+759,Glp-1 Receptor Agonists,266.0,4
+760,Long Acting Insulin,266.0,4
+761,Medium Acting Insulin,266.0,4
+762,Rapid Acting Insulin,266.0,4
+763,Glucocorticoids,267.0,4
+764,Adjunct Anti-Epileptic,268.0,4
+765,Aldose Reductase Inhibitor,268.0,4
+766,Primary Anti-Epileptic,268.0,4
+767,Calcium Regulator,269.0,4
+768,Hormone Preparations,269.0,4
+769,Infertility,269.0,4
+770,Menopausal Symptoms,269.0,4
+771,Drugs Inhibiting Gonadotrophin,270.0,4
+772,Growth Hormone Antagonist,270.0,4
+773,"Infertility, Trophic Hormones",270.0,4
+774,Trophic Hormones & Related Synthetic Drugs,270.0,4
+775,Androgens,271.0,4
+776,"Emergency Contraceptive, Oral Contraceptive",271.0,4
+777,Female Sex Hormones,271.0,4
+778,"Female Sex Hormones, Oral Contraceptive",271.0,4
+779,Gonadotropin-Releasing Hormone Antagonist,271.0,4
+780,"Infertility, Menopausal Symptoms, Female Sex Hormones",271.0,4
+781,"Menopausal Symptoms, Female Sex Hormones",271.0,4
+782,"Menopausal Symptoms, Female Sex Hormones, Oral Contraceptive",271.0,4
+783,Oral Contraceptive,271.0,4
+784,Anti-Thyroid,272.0,4
+785,Thyroid Drugs & Hormone,272.0,4
+786,medicine,273.0,4
+787,Combined Ophthalmic Steroid - Antibiotic,274.0,4
+788,"Combined Ophthalmic Steroid - Antibiotic, Ophthalmic Steroid",274.0,4
+789,medicine,275.0,4
+790,Drugs Affecting Exocrine Secretions,276.0,4
+791,medicine,277.0,4
+792,Mydriatic & Cycloplegic Agents,278.0,4
+793,Ocular Perioperative,279.0,4
+794,Ophthalmic And Topical Antibacterial,280.0,4
+795,medicine,281.0,4
+796,Ophthalmic Antibacterial,282.0,4
+797,medicine,283.0,4
+798,medicine,284.0,4
+799,medicine,285.0,4
+800,medicine,286.0,4
+801,"Combined Hydrocortisone,Combined  Ophthalmic Steroid - Antibiotic",287.0,4
+802,medicine,288.0,4
+803,Ophthalmic Diagnosis,289.0,4
+804,Aminosalicylates,290.0,4
+805,"Irritable Bowel Syndrome, Rheumatoid Arthritis, Ulcerative Colitis",290.0,4
+806,Ulcerative Colitis,290.0,4
+807,Antacid With Laxative Action,291.0,4
+808,Antacids,291.0,4
+809,"Bulk-Forming Laxatives, Herbal And Nutraceuticals",291.0,4
+810,Enema Solution,291.0,4
+811,Osmotic Purgatives,291.0,4
+812,Other Laxative,291.0,4
+813,Stimulant Laxative,291.0,4
+814,Stimulant Purgatives,291.0,4
+815,Stool Softener,291.0,4
+816,"Amoebicides, Anti-Diarrhoeal Antiprotozoal",292.0,4
+817,Anti-Diarrhoeal,292.0,4
+818,Anti-Diarrhoeal & Antiprotozoal,292.0,4
+819,"Anti-Diarrhoeal, Anti-Motility",292.0,4
+820,Water Purifying Agent,292.0,4
+821,Antacids,293.0,4
+822,Anti-Dyspeptic,293.0,4
+823,Anti-Dyspeptic/Carminatives,293.0,4
+824,"Motility Stimulants, Dopamine Antagonist, Prokinetic",293.0,4
+825,PPI,293.0,4
+826,Anti-Emetic,294.0,4
+827,Carboxylic Acids & Derivatives,294.0,4
+828,"Carboxylic Acids & Derivatives, Prokinetic",294.0,4
+829,Anti-Dyspeptic/Carminatives,295.0,4
+830,Antacids,296.0,4
+831,H2 Receptor Antagonist,296.0,4
+832,PPI,296.0,4
+833,Anti-Gallstones,297.0,4
+834,"Cholagogues, Cholelitholytics & Hepatic Protectors, Pulmonary Surfactants",297.0,4
+835,Digestive Enzyme,297.0,4
+836,"Compound Steroidal Preparations, Ano-Rectal",298.0,4
+837,Phlebotonic & Vascular Protecting Preparation,298.0,4
+838,Anti H. Pylori,299.0,4
+839,Anticholinergics,299.0,4
+840,"Anticholinergics, Anti-Spasmodics, Bph/ Urinary Retention/Urinary Incontinence",299.0,4
+841,Anticholinergics/Anti-Spasmodics,299.0,4
+842,"Anticholinergics/Anti-Spasmodics, Herbal And Nutraceuticals",299.0,4
+843,"Anticholinergics/Anti-Spasmodics, Mydriatic & Cycloplegic Agents",299.0,4
+844,Chelating Complex,299.0,4
+845,"Drugs Acting On The Uterus, Prostaglandin Analogues",299.0,4
+846,PPI,300.0,4
+847,Prevention Of Kidney Stone Formation,301.0,4
+848,"Prevention Of Kidney Stone Formation, Urinary Alkalinizing Agent",301.0,4
+849,Ano-Rectal,302.0,4
+850,Drugs Acting On The Uterus,302.0,4
+851,"Drugs Acting On The Uterus, Emergency Contraceptive Pill",302.0,4
+852,Erectile Dysfunction,302.0,4
+853,Selective Vasopressin V2-Receptor Antagonist,302.0,4
+854,Vaginal And Vulval Condition,302.0,4
+855,Haemodialysis Solutions,303.0,4
+856,Kidney Dialysis,303.0,4
+857,Peritoneal Dialysis Solution,303.0,4
+858,Reduction Of Serum Phosphorus In Patients With Esrd,303.0,4
+859,Synthetic Analogue Of Adh,303.0,4
+860,medicine,303.0,4
+861,Bph/ Urinary Retention/ Urinary Incontinence,304.0,4
+862,Irrigation Solution For Urological Surgery,305.0,4
+863,Systemic Urinary Anti- Infective,305.0,4
+864,medicine,306.0,4
+865,medicine,307.0,4
+866,Sexual Wellness_,308.0,4
+867,healthcare,308.0,4
+868,medicine,308.0,4
+869,Drugs For Growth Failure,309.0,4
+870,Methoxsalen Preparation,309.0,4
+871,medicine,309.0,4
+872,medicine,310.0,4
+873,medicine,311.0,4
+874,Disease-Modifying Antirheumatic Drugs,312.0,4
+875,Gout,312.0,4
+876,NSAIDs,312.0,4
+877,"NSAIDs, Oral Ulceration & Inflammation",312.0,4
+878,Non-Opioid Analgesics,312.0,4
+879,"Osteoarthritis, Rheumatoid Arthritis, NSAIDs",312.0,4
+880,Rheumatoid Arthritis,312.0,4
+881,"Central Skeletal Muscle Relaxants, Local Skeletal Muscle Relaxants",313.0,4
+882,Centrally Acting Skeletal Muscle Relaxants,313.0,4
+883,Locally Acting Skeletal Muscle Relaxants,313.0,4
+884,Myasthenia Gravis,313.0,4
+885,Enzymes,314.0,4
+886,Topical Anti-Inflammatory,314.0,4
+887,Anticholinergic Bronchodilators,315.0,4
+888,Antihistamines Anti-Allergies & Hypo-Sensitisation,315.0,4
+889,Bronchodilator,315.0,4
+890,"Bronchodilator, Methyl Xanthine Derivatives",315.0,4
+891,"Bronchodilator, Methyl Xanthine Derivatives, Analeptics, Theophylline",315.0,4
+892,"Bronchodilator, Theophylline",315.0,4
+893,Combined Bronchodilators,315.0,4
+894,Cromoglycate,315.0,4
+895,Leukotriene Receptor Antagonists,315.0,4
+896,Long-Acting Selective Β-Adrenoceptor Stimulants,315.0,4
+897,"Long-Acting Selective Β-Adrenoceptor Stimulants, Respiratory Corticosteroids",315.0,4
+898,Respiratory Corticosteroids,315.0,4
+899,Short-Acting Selective & Β2-Adrenoceptor Stimulants,315.0,4
+900,Combined Cough Expectorants,316.0,4
+901,"Combined Cough Expectorants, Combined Cough Suppressants",316.0,4
+902,"Combined Cough Expectorants, Cough Expectorants & Mucolytics",316.0,4
+903,Combined Cough Suppressants,316.0,4
+904,Cough Expectorants & Mucolytics,316.0,4
+905,Cough Suppressant,316.0,4
+906,Analeptics,317.0,4
+907,Non-Prostanoid Ip Prostacyclin Receptor Agonist,317.0,4
+908,medicine,318.0,4
+909,Anti-Oxidant Multivitamin,319.0,4
+910,"Anti-Oxidant Multivitamin ,Combined Vitamin",319.0,4
+911,Anti-Oxidant Multivitamin Multimineral,319.0,4
+912,"Combined Vitamin Preparations, Vitamin-B",319.0,4
+913,Specific Combined Vitamin,319.0,4
+914,"Herbal And Nutraceuticals, Combined Mineral & Vitamin",320.0,4
+915,Specific Mineral,320.0,4
+916,Specific Mineral & Combined Vitamin,320.0,4
+917,Specific Mineral Preparations,320.0,4
+918,"Herbal And Nutraceuticals, Supplements",321.0,4
+919,"Hormone Preparations, Oral Nutrition",321.0,4
+920,Iv Fluids,321.0,4
+921,Parenteral Nutrition,321.0,4
+922,Supplements & Adjuvant Therapy,321.0,4
+923,Oral Nutritions,322.0,4
+924,"Herbal And Nutraceuticals, Vitamin-E",323.0,4
+925,Vitamin-A,323.0,4
+926,Vitamin-B,323.0,4
+927,Vitamin-C,323.0,4
+928,Vitamin-K,323.0,4
+929,"Antacids, Electrolytes Preparations",324.0,4
+930,Electrolytes,324.0,4
+931,Electrolytes Preparations,324.0,4
+932,"Intravenous Fluid Preparations, Urinary Alkalinizing Agent",324.0,4
+933,Oral Electrolytes,324.0,4
+934,Plasma Expanders,324.0,4
+935,beauty,329.0,4
+936,beauty,330.0,4
+937,beauty,331.0,4
+938,beauty,332.0,4
+939,skincare,332.0,4
+940,beauty,333.0,4
+941,beauty,334.0,4
+942,beauty,335.0,4
+943,beauty,336.0,4
+944,beauty,337.0,4
+945,beauty,338.0,4
+946,beauty,339.0,4
+947,beauty,340.0,4
+948,beauty,341.0,4
+949,healthcare,341.0,4
+950,beauty,342.0,4
+951,beauty,343.0,4
+952,beauty,344.0,4
+953,beauty,356.0,4
+954,beauty,357.0,4
+955,beauty,358.0,4
+956,beauty,359.0,4
+957,beauty,360.0,4
+958,beauty,362.0,4
+959,beauty,363.0,4
+960,beauty,364.0,4
+961,beauty,365.0,4
+962,beauty,366.0,4
+963,beauty,367.0,4
+964,Moisturiser,368.0,4
+965,beauty,368.0,4
+966,medicine,368.0,4
+967,beauty,369.0,4
+968,beauty,370.0,4
+969,beauty,371.0,4
+970,beauty,372.0,4
+971,beauty,373.0,4
+972,beauty,375.0,4
+973,beauty,376.0,4
+974,beauty,377.0,4
+975,beauty,378.0,4
+976,beauty,380.0,4
+977,beauty,381.0,4
+978,beauty,382.0,4
+979,beauty,383.0,4
+980,beauty,385.0,4
+981,supplement,387.0,4
+982,supplement,388.0,4
+983,supplement,389.0,4
+984,supplement,390.0,4
+985,supplement,391.0,4
+986,supplement,392.0,4
+987,supplement,393.0,4
+988,supplement,394.0,4
+989,supplement,395.0,4
+990,supplement,396.0,4
+991,General Multivitamins,397.0,4
+992,supplement,397.0,4
+993,supplement,398.0,4
+994,supplement,399.0,4
+995,Calcium,401.0,4
+996,Magnesium,401.0,4
+997,Zinc,401.0,4
+998,Vitamin B12 & B Complex,402.0,4
+999,Vitamin D3,402.0,4
+1000,baby_&_mom_care,408.0,5
+1001,baby_&_mom_care,410.0,5
+1002,baby_&_mom_care,413.0,5
+1003,baby_&_mom_care,414.0,5
+1004,baby_&_mom_care,417.0,5
+1005,baby_&_mom_care,419.0,5
+1006,baby_&_mom_care,420.0,5
+1007,baby_&_mom_care,421.0,5
+1008,baby_&_mom_care,422.0,5
+1009,baby_&_mom_care,426.0,5
+1010,baby_&_mom_care,427.0,5
+1011,baby_&_mom_care,428.0,5
+1012,food,437.0,5
+1013,food,438.0,5
+1014,food,439.0,5
+1015,food,440.0,5
+1016,beauty,448.0,5
+1017,home_care,459.0,5
+1018,medicine,468.0,5
+1019,medicine,469.0,5
+1020,medicine,470.0,5
+1021,medicine,471.0,5
+1022,medicine,472.0,5
+1023,medicine,473.0,5
+1024,medicine,474.0,5
+1025,medicine,475.0,5
+1026,medicine,476.0,5
+1027,medicine,477.0,5
+1028,medicine,478.0,5
+1029,medicine,479.0,5
+1030,medicine,480.0,5
+1031,medicine,481.0,5
+1032,medicine,482.0,5
+1033,medicine,483.0,5
+1034,medicine,484.0,5
+1035,medicine,485.0,5
+1036,medicine,488.0,5
+1037,medicine,489.0,5
+1038,medicine,490.0,5
+1039,medicine,491.0,5
+1040,medicine,492.0,5
+1041,medicine,493.0,5
+1042,medicine,494.0,5
+1043,medicine,495.0,5
+1044,medicine,496.0,5
+1045,medicine,497.0,5
+1046,medicine,498.0,5
+1047,medicine,499.0,5
+1048,medicine,500.0,5
+1049,medicine,501.0,5
+1050,medicine,502.0,5
+1051,medicine,503.0,5
+1052,medicine,504.0,5
+1053,medicine,505.0,5
+1054,medicine,506.0,5
+1055,medicine,507.0,5
+1056,medicine,508.0,5
+1057,medicine,509.0,5
+1058,medicine,510.0,5
+1059,medicine,511.0,5
+1060,medicine,512.0,5
+1061,medicine,513.0,5
+1062,medicine,514.0,5
+1063,medicine,515.0,5
+1064,medicine,516.0,5
+1065,medicine,517.0,5
+1066,medicine,518.0,5
+1067,medicine,519.0,5
+1068,medicine,520.0,5
+1069,medicine,521.0,5
+1070,medicine,522.0,5
+1071,medicine,523.0,5
+1072,medicine,524.0,5
+1073,medicine,525.0,5
+1074,medicine,526.0,5
+1075,medicine,527.0,5
+1076,medicine,528.0,5
+1077,medicine,529.0,5
+1078,medicine,530.0,5
+1079,medicine,531.0,5
+1080,medicine,532.0,5
+1081,medicine,533.0,5
+1082,medicine,534.0,5
+1083,medicine,535.0,5
+1084,medicine,536.0,5
+1085,medicine,538.0,5
+1086,medicine,539.0,5
+1087,medicine,540.0,5
+1088,medicine,541.0,5
+1089,medicine,542.0,5
+1090,medicine,543.0,5
+1091,medicine,544.0,5
+1092,medicine,545.0,5
+1093,medicine,546.0,5
+1094,medicine,547.0,5
+1095,medicine,548.0,5
+1096,medicine,549.0,5
+1097,medicine,550.0,5
+1098,medicine,551.0,5
+1099,medicine,552.0,5
+1100,medicine,553.0,5
+1101,medicine,554.0,5
+1102,medicine,555.0,5
+1103,medicine,557.0,5
+1104,medicine,558.0,5
+1105,medicine,559.0,5
+1106,medicine,560.0,5
+1107,medicine,561.0,5
+1108,medicine,562.0,5
+1109,medicine,563.0,5
+1110,medicine,564.0,5
+1111,medicine,565.0,5
+1112,medicine,566.0,5
+1113,medicine,567.0,5
+1114,medicine,568.0,5
+1115,medicine,569.0,5
+1116,medicine,570.0,5
+1117,medicine,571.0,5
+1118,medicine,572.0,5
+1119,medicine,573.0,5
+1120,medicine,574.0,5
+1121,medicine,575.0,5
+1122,medicine,576.0,5
+1123,medicine,577.0,5
+1124,medicine,578.0,5
+1125,medicine,579.0,5
+1126,medicine,580.0,5
+1127,medicine,582.0,5
+1128,medicine,583.0,5
+1129,medicine,584.0,5
+1130,medicine,585.0,5
+1131,medicine,586.0,5
+1132,medicine,587.0,5
+1133,medicine,588.0,5
+1134,medicine,589.0,5
+1135,medicine,590.0,5
+1136,medicine,591.0,5
+1137,medicine,592.0,5
+1138,medicine,594.0,5
+1139,medicine,595.0,5
+1140,medicine,596.0,5
+1141,medicine,597.0,5
+1142,medicine,598.0,5
+1143,medicine,599.0,5
+1144,medicine,600.0,5
+1145,medicine,601.0,5
+1146,medicine,602.0,5
+1147,medicine,603.0,5
+1148,medicine,604.0,5
+1149,medicine,605.0,5
+1150,medicine,606.0,5
+1151,medicine,607.0,5
+1152,medicine,608.0,5
+1153,medicine,609.0,5
+1154,medicine,610.0,5
+1155,medicine,611.0,5
+1156,medicine,612.0,5
+1157,medicine,613.0,5
+1158,medicine,614.0,5
+1159,medicine,615.0,5
+1160,medicine,616.0,5
+1161,medicine,617.0,5
+1162,medicine,618.0,5
+1163,medicine,619.0,5
+1164,medicine,620.0,5
+1165,medicine,621.0,5
+1166,medicine,622.0,5
+1167,medicine,623.0,5
+1168,medicine,624.0,5
+1169,medicine,625.0,5
+1170,medicine,626.0,5
+1171,medicine,627.0,5
+1172,medicine,628.0,5
+1173,medicine,629.0,5
+1174,medicine,630.0,5
+1175,medicine,631.0,5
+1176,medicine,632.0,5
+1177,medicine,633.0,5
+1178,medicine,634.0,5
+1179,medicine,635.0,5
+1180,medicine,636.0,5
+1181,medicine,637.0,5
+1182,medicine,638.0,5
+1183,medicine,639.0,5
+1184,medicine,640.0,5
+1185,medicine,641.0,5
+1186,medicine,642.0,5
+1187,medicine,643.0,5
+1188,medicine,644.0,5
+1189,medicine,645.0,5
+1190,medicine,646.0,5
+1191,medicine,647.0,5
+1192,medicine,648.0,5
+1193,medicine,649.0,5
+1194,medicine,650.0,5
+1195,medicine,651.0,5
+1196,medicine,652.0,5
+1197,medicine,653.0,5
+1198,medicine,654.0,5
+1199,medicine,655.0,5
+1200,medicine,656.0,5
+1201,medicine,657.0,5
+1202,medicine,658.0,5
+1203,medicine,659.0,5
+1204,medicine,660.0,5
+1205,medicine,661.0,5
+1206,medicine,662.0,5
+1207,medicine,663.0,5
+1208,medicine,664.0,5
+1209,medicine,665.0,5
+1210,medicine,666.0,5
+1211,medicine,667.0,5
+1212,medicine,670.0,5
+1213,medicine,671.0,5
+1214,medicine,676.0,5
+1215,beauty,677.0,5
+1216,medicine,677.0,5
+1217,medicine,678.0,5
+1218,medicine,679.0,5
+1219,medicine,680.0,5
+1220,medicine,681.0,5
+1221,medicine,682.0,5
+1222,medicine,683.0,5
+1223,medicine,684.0,5
+1224,medicine,685.0,5
+1225,medicine,686.0,5
+1226,medicine,687.0,5
+1227,medicine,688.0,5
+1228,medicine,689.0,5
+1229,medicine,690.0,5
+1230,medicine,691.0,5
+1231,medicine,692.0,5
+1232,medicine,693.0,5
+1233,medicine,694.0,5
+1234,medicine,695.0,5
+1235,medicine,696.0,5
+1236,medicine,697.0,5
+1237,medicine,698.0,5
+1238,medicine,699.0,5
+1239,medicine,700.0,5
+1240,medicine,701.0,5
+1241,medicine,704.0,5
+1242,medicine,705.0,5
+1243,medicine,710.0,5
+1244,medicine,711.0,5
+1245,medicine,712.0,5
+1246,medicine,714.0,5
+1247,medicine,715.0,5
+1248,medicine,716.0,5
+1249,medicine,718.0,5
+1250,medicine,719.0,5
+1251,medicine,720.0,5
+1252,medicine,721.0,5
+1253,medicine,722.0,5
+1254,medicine,723.0,5
+1255,medicine,724.0,5
+1256,medicine,725.0,5
+1257,medicine,726.0,5
+1258,medicine,727.0,5
+1259,medicine,728.0,5
+1260,medicine,729.0,5
+1261,medicine,730.0,5
+1262,medicine,731.0,5
+1263,medicine,732.0,5
+1264,medicine,733.0,5
+1265,medicine,734.0,5
+1266,medicine,735.0,5
+1267,medicine,736.0,5
+1268,medicine,737.0,5
+1269,medicine,738.0,5
+1270,medicine,739.0,5
+1271,medicine,740.0,5
+1272,medicine,741.0,5
+1273,medicine,742.0,5
+1274,medicine,743.0,5
+1275,medicine,744.0,5
+1276,medicine,745.0,5
+1277,medicine,746.0,5
+1278,medicine,747.0,5
+1279,medicine,748.0,5
+1280,medicine,749.0,5
+1281,medicine,750.0,5
+1282,medicine,751.0,5
+1283,medicine,752.0,5
+1284,medicine,753.0,5
+1285,medicine,754.0,5
+1286,medicine,755.0,5
+1287,medicine,756.0,5
+1288,medicine,757.0,5
+1289,medicine,758.0,5
+1290,medicine,759.0,5
+1291,medicine,760.0,5
+1292,medicine,761.0,5
+1293,medicine,762.0,5
+1294,medicine,763.0,5
+1295,medicine,764.0,5
+1296,medicine,765.0,5
+1297,medicine,766.0,5
+1298,medicine,767.0,5
+1299,medicine,768.0,5
+1300,medicine,769.0,5
+1301,medicine,770.0,5
+1302,medicine,771.0,5
+1303,medicine,772.0,5
+1304,medicine,773.0,5
+1305,medicine,774.0,5
+1306,medicine,775.0,5
+1307,medicine,776.0,5
+1308,medicine,777.0,5
+1309,medicine,778.0,5
+1310,medicine,779.0,5
+1311,medicine,780.0,5
+1312,medicine,781.0,5
+1313,medicine,782.0,5
+1314,medicine,783.0,5
+1315,medicine,784.0,5
+1316,medicine,785.0,5
+1317,medicine,787.0,5
+1318,medicine,788.0,5
+1319,medicine,790.0,5
+1320,medicine,792.0,5
+1321,medicine,793.0,5
+1322,medicine,794.0,5
+1323,medicine,796.0,5
+1324,medicine,801.0,5
+1325,medicine,803.0,5
+1326,medicine,804.0,5
+1327,medicine,805.0,5
+1328,medicine,806.0,5
+1329,medicine,807.0,5
+1330,medicine,808.0,5
+1331,medicine,809.0,5
+1332,medicine,810.0,5
+1333,medicine,811.0,5
+1334,medicine,812.0,5
+1335,medicine,813.0,5
+1336,medicine,814.0,5
+1337,medicine,815.0,5
+1338,medicine,816.0,5
+1339,medicine,817.0,5
+1340,medicine,818.0,5
+1341,medicine,819.0,5
+1342,medicine,820.0,5
+1343,medicine,821.0,5
+1344,medicine,822.0,5
+1345,medicine,823.0,5
+1346,medicine,824.0,5
+1347,medicine,825.0,5
+1348,medicine,826.0,5
+1349,medicine,827.0,5
+1350,medicine,828.0,5
+1351,medicine,829.0,5
+1352,medicine,830.0,5
+1353,medicine,831.0,5
+1354,medicine,832.0,5
+1355,medicine,833.0,5
+1356,medicine,834.0,5
+1357,medicine,835.0,5
+1358,medicine,836.0,5
+1359,medicine,837.0,5
+1360,medicine,838.0,5
+1361,medicine,839.0,5
+1362,medicine,840.0,5
+1363,medicine,841.0,5
+1364,medicine,842.0,5
+1365,medicine,843.0,5
+1366,medicine,844.0,5
+1367,medicine,845.0,5
+1368,medicine,846.0,5
+1369,medicine,847.0,5
+1370,medicine,848.0,5
+1371,medicine,849.0,5
+1372,medicine,850.0,5
+1373,medicine,851.0,5
+1374,medicine,852.0,5
+1375,medicine,853.0,5
+1376,medicine,854.0,5
+1377,medicine,855.0,5
+1378,medicine,856.0,5
+1379,medicine,857.0,5
+1380,medicine,858.0,5
+1381,medicine,859.0,5
+1382,medicine,861.0,5
+1383,medicine,862.0,5
+1384,medicine,863.0,5
+1385,medicine,866.0,5
+1386,sexual_wellness,866.0,5
+1387,medicine,869.0,5
+1388,medicine,870.0,5
+1389,medicine,874.0,5
+1390,medicine,875.0,5
+1391,medicine,876.0,5
+1392,medicine,877.0,5
+1393,medicine,878.0,5
+1394,medicine,879.0,5
+1395,medicine,880.0,5
+1396,medicine,881.0,5
+1397,medicine,882.0,5
+1398,medicine,883.0,5
+1399,medicine,884.0,5
+1400,medicine,885.0,5
+1401,medicine,886.0,5
+1402,medicine,887.0,5
+1403,medicine,888.0,5
+1404,medicine,889.0,5
+1405,medicine,890.0,5
+1406,medicine,891.0,5
+1407,medicine,892.0,5
+1408,medicine,893.0,5
+1409,medicine,894.0,5
+1410,medicine,895.0,5
+1411,medicine,896.0,5
+1412,medicine,897.0,5
+1413,medicine,898.0,5
+1414,medicine,899.0,5
+1415,medicine,900.0,5
+1416,medicine,901.0,5
+1417,medicine,902.0,5
+1418,medicine,903.0,5
+1419,medicine,904.0,5
+1420,medicine,905.0,5
+1421,medicine,906.0,5
+1422,medicine,907.0,5
+1423,medicine,909.0,5
+1424,medicine,910.0,5
+1425,medicine,911.0,5
+1426,medicine,912.0,5
+1427,medicine,913.0,5
+1428,medicine,914.0,5
+1429,medicine,915.0,5
+1430,medicine,916.0,5
+1431,medicine,917.0,5
+1432,medicine,918.0,5
+1433,medicine,919.0,5
+1434,medicine,920.0,5
+1435,medicine,921.0,5
+1436,medicine,922.0,5
+1437,medicine,923.0,5
+1438,medicine,924.0,5
+1439,medicine,925.0,5
+1440,medicine,926.0,5
+1441,medicine,927.0,5
+1442,medicine,928.0,5
+1443,medicine,929.0,5
+1444,medicine,930.0,5
+1445,medicine,931.0,5
+1446,medicine,932.0,5
+1447,medicine,933.0,5
+1448,medicine,934.0,5
+1449,beauty,939.0,5
+1450,beauty,949.0,5
+1451,beauty,964.0,5
+1452,supplement,991.0,5
+1453,supplement,995.0,5
+1454,supplement,996.0,5
+1455,supplement,997.0,5
+1456,supplement,998.0,5
+1457,supplement,999.0,5
